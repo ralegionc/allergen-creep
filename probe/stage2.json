@@ -1,0 +1,808 @@
+[
+ {
+  "code": "7622210450098",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "25",
+  "new": "38",
+  "rev": 75,
+  "years": 4.6,
+  "old_allergens": [
+   "en:eggs",
+   "en:gluten",
+   "en:milk",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:eggs",
+   "en:gluten",
+   "en:milk",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "0731216103987",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "3",
+  "new": "18",
+  "rev": 35,
+  "years": 6.9,
+  "old_allergens": [
+   "en:gluten",
+   "en:milk",
+   "en:peanuts"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:milk",
+   "en:peanuts"
+  ]
+ },
+ {
+  "code": "6111101001361",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "8712566134144",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "12",
+  "new": "17",
+  "rev": 41,
+  "years": 3.1,
+  "old_allergens": [
+   "en:sulphur-dioxide-and-sulphites"
+  ],
+  "new_allergens": [
+   "en:mustard",
+   "en:Metabisulphite"
+  ]
+ },
+ {
+  "code": "0815074022809",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "0016000170032",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "7",
+  "new": "12",
+  "rev": 33,
+  "years": 3.6,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "0078895300024",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "7",
+  "new": "17",
+  "rev": 36,
+  "years": 6.2,
+  "old_allergens": [
+   "en:gluten",
+   "en:molluscs"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:molluscs"
+  ]
+ },
+ {
+  "code": "0894700010144",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "2",
+  "new": "6",
+  "rev": 19,
+  "years": 5.0,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "0856312002771",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "2",
+  "new": "196",
+  "rev": 125,
+  "years": 2.6,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "0810032300463",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "3",
+  "new": "4",
+  "rev": 9,
+  "years": 1.7,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "6111242103528",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "2",
+  "new": "8",
+  "rev": 20,
+  "years": 6.2,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "7613035833272",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "17",
+  "new": "53",
+  "rev": 100,
+  "years": 4.7,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "0096619555505",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "0855469006557",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "0689544083009",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "3076820002064",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "3",
+  "new": "16",
+  "rev": 38,
+  "years": 5.3,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "0072250037068",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "0894700010137",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "0041570052785",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "0096619225798",
+  "country": "united-states",
+  "result": "same photo or other language"
+ },
+ {
+  "code": "8000500037560",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "16",
+  "new": "64",
+  "rev": 165,
+  "years": 4.9,
+  "old_allergens": [
+   "en:gluten",
+   "en:milk",
+   "en:nuts",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:milk",
+   "en:nuts",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "6111099005396",
+  "country": "united-states",
+  "result": "same photo or other language"
+ },
+ {
+  "code": "0030000010402",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "3",
+  "new": "59",
+  "rev": 70,
+  "years": 10.1,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "3245550078704",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "2",
+  "new": "13",
+  "rev": 22,
+  "years": 7.3,
+  "old_allergens": [
+   "en:celery",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "6111252860077",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "4",
+  "new": "10",
+  "rev": 16,
+  "years": 5.8,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "0078742051451",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "8",
+  "new": "11",
+  "rev": 44,
+  "years": 4.7,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "20000691",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "8",
+  "new": "26",
+  "rev": 49,
+  "years": 6.0,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "5010044006529",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "6191509900688",
+  "country": "united-states",
+  "result": "not reached"
+ },
+ {
+  "code": "3175681072916",
+  "country": "united-states",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "23",
+  "new": "41",
+  "rev": 62,
+  "years": 7.5,
+  "old_allergens": [
+   "en:gluten",
+   "en:milk"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:milk"
+  ]
+ },
+ {
+  "code": "3175681028098",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "10",
+  "new": "39",
+  "rev": 75,
+  "years": 9.4,
+  "old_allergens": [
+   "en:celery",
+   "en:gluten",
+   "fr:avoine"
+  ],
+  "new_allergens": [
+   "en:celery",
+   "en:gluten"
+  ]
+ },
+ {
+  "code": "3366321051983",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "21",
+  "new": "36",
+  "rev": 78,
+  "years": 4.1,
+  "old_allergens": [
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "3083680613576",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "15",
+  "new": "28",
+  "rev": 60,
+  "years": 7.0,
+  "old_allergens": [
+   "en:celery",
+   "en:gluten",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:celery",
+   "en:gluten",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "3046920028004",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "46",
+  "new": "67",
+  "rev": 249,
+  "years": 1.4,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:milk",
+   "en:nuts"
+  ]
+ },
+ {
+  "code": "8720182556738",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "15",
+  "new": "21",
+  "rev": 71,
+  "years": 2.6,
+  "old_allergens": [
+   "en:mustard",
+   "en:sulphur-dioxide-and-sulphites"
+  ],
+  "new_allergens": [
+   "en:mustard",
+   "en:sulphur-dioxide-and-sulphites"
+  ]
+ },
+ {
+  "code": "3480341000674",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "4",
+  "new": "15",
+  "rev": 10,
+  "years": 1.4,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "5449000214799",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "37",
+  "new": "80",
+  "rev": 203,
+  "years": 5.0,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "7300400481588",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "54",
+  "new": "98",
+  "rev": 190,
+  "years": 5.8,
+  "old_allergens": [
+   "en:gluten",
+   "en:sesame-seeds"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:sesame-seeds"
+  ]
+ },
+ {
+  "code": "3083680973939",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "5",
+  "new": "25",
+  "rev": 58,
+  "years": 12.7,
+  "old_allergens": [
+   "en:gluten"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:Cereals with Gluten"
+  ]
+ },
+ {
+  "code": "3760020508012",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "29",
+  "new": "53",
+  "rev": 105,
+  "years": 3.0,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "5060042641000",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_de",
+  "old": "12",
+  "new": "80",
+  "rev": 156,
+  "years": 9.5,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "3412290070071",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "2",
+  "new": "21",
+  "rev": 25,
+  "years": 4.5,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "7622300689124",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "2",
+  "new": "59",
+  "rev": 109,
+  "years": 8.0,
+  "old_allergens": [
+   "en:gluten",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:eggs",
+   "en:gluten",
+   "en:milk",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "8076809513753",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_de",
+  "old": "28",
+  "new": "45",
+  "rev": 275,
+  "years": 2.5,
+  "old_allergens": [
+   "en:milk",
+   "en:nuts"
+  ],
+  "new_allergens": [
+   "en:milk",
+   "en:nuts"
+  ]
+ },
+ {
+  "code": "3228857001316",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "10",
+  "new": "26",
+  "rev": 1008,
+  "years": 3.6,
+  "old_allergens": [
+   "en:eggs",
+   "en:gluten",
+   "en:milk"
+  ],
+  "new_allergens": [
+   "en:eggs",
+   "en:gluten",
+   "en:milk"
+  ]
+ },
+ {
+  "code": "6111266962187",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "4",
+  "new": "7",
+  "rev": 13,
+  "years": 1.8,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "59032823",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "36",
+  "new": "41",
+  "rev": 158,
+  "years": 2.2,
+  "old_allergens": [
+   "en:milk",
+   "en:nuts",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:milk",
+   "en:nuts",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "5411188112709",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_de",
+  "old": "48",
+  "new": "179",
+  "rev": 531,
+  "years": 5.7,
+  "old_allergens": [
+   "en:nuts"
+  ],
+  "new_allergens": [
+   "en:nuts"
+  ]
+ },
+ {
+  "code": "6111206000733",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_ar",
+  "old": "5",
+  "new": "9",
+  "rev": 36,
+  "years": 3.2,
+  "old_allergens": [
+   "en:milk"
+  ],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "3251491787810",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "41",
+  "new": "64",
+  "rev": 75,
+  "years": 6.8,
+  "old_allergens": [
+   "en:gluten",
+   "en:milk",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:gluten",
+   "en:milk",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "3046920010047",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "38",
+  "new": "59",
+  "rev": 168,
+  "years": 3.9,
+  "old_allergens": [
+   "en:milk"
+  ],
+  "new_allergens": [
+   "en:milk"
+  ]
+ },
+ {
+  "code": "6111252421582",
+  "country": "france",
+  "result": "same photo or other language"
+ },
+ {
+  "code": "20267605",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "85",
+  "new": "106",
+  "rev": 321,
+  "years": 2.0,
+  "old_allergens": [
+   "en:nuts"
+  ],
+  "new_allergens": [
+   "en:nuts"
+  ]
+ },
+ {
+  "code": "3068320123264",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "7",
+  "new": "33",
+  "rev": 58,
+  "years": 3.2,
+  "old_allergens": [],
+  "new_allergens": []
+ },
+ {
+  "code": "4056489039518",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "3",
+  "new": "20",
+  "rev": 20,
+  "years": 3.5,
+  "old_allergens": [],
+  "new_allergens": [
+   "en:gluten"
+  ]
+ },
+ {
+  "code": "8480000168832",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_es",
+  "old": "9",
+  "new": "30",
+  "rev": 115,
+  "years": 3.7,
+  "old_allergens": [
+   "en:peanuts"
+  ],
+  "new_allergens": [
+   "en:peanuts"
+  ]
+ },
+ {
+  "code": "80176800",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_en",
+  "old": "18",
+  "new": "52",
+  "rev": 170,
+  "years": 8.4,
+  "old_allergens": [
+   "en:milk",
+   "en:nuts",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:milk",
+   "en:nuts",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "0037600106009",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "12",
+  "new": "22",
+  "rev": 74,
+  "years": 4.1,
+  "old_allergens": [
+   "en:peanuts"
+  ],
+  "new_allergens": [
+   "en:peanuts"
+  ]
+ },
+ {
+  "code": "7622400006753",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "19",
+  "new": "21",
+  "rev": 61,
+  "years": 1.1,
+  "old_allergens": [
+   "en:milk",
+   "en:soybeans"
+  ],
+  "new_allergens": [
+   "en:milk",
+   "en:soybeans"
+  ]
+ },
+ {
+  "code": "6111035000430",
+  "country": "france",
+  "result": "pair",
+  "key": "ingredients_fr",
+  "old": "7",
+  "new": "26",
+  "rev": 48,
+  "years": 6.1,
+  "old_allergens": [],
+  "new_allergens": []
+ }
+]

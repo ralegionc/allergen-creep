@@ -1,0 +1,27 @@
+code,allergen,old_image,new_image,kind,verdict,checked_by,reason
+3041090061646,milk,8,46,new,false,ocr text,dutch compound word
+3017760290692,egg,4,6,new,false,ocr text,ocr misread the old label
+3250390111412,soy,3,14,was may-contain,real,photo,
+3250391603619,sulphites,1,5,new,real,photo,
+3263850576010,milk,3,8,was may-contain,real,photo,
+3263850576010,soy,3,8,was may-contain,real,photo,
+3273220182550,milk,2,9,new,false,ocr text,yoghurt alternative
+3270160661770,egg,9,19,new,false,ocr text,ocr misread the old label
+3270160832330,sulphites,2,7,new,real,photo,
+3700133906022,mustard,1,7,new,false,ocr text,may-contain wording missed
+3587221155278,egg,5,11,new,false,ocr text,ocr misread the old label
+3596710360116,egg,3,15,new,false,ocr text,ocr misread the old label
+4000415358303,soy,2,9,new,false,ocr text,ocr misread the old label
+8008698012857,wheat/gluten,3,19,new,false,ocr text,sans ble
+8000430138719,milk,2,18,new,false,ocr text,ocr misread the old label
+8076809523547,egg,19,69,new,false,ocr text,ocr misread the old label
+8712100583452,tree nuts,3,11,new,false,ocr text,nutmeg
+8480017271952,fish,11,13,new,false,ocr text,cod. is a code
+7896181710202,tree nuts,10,16,was may-contain,false,ocr text,may-contain wording missed
+7896181710202,soy,10,16,new,false,ocr text,may-contain wording missed
+2006050013289,egg,2,4,new,false,ocr text,ocr misread the old label
+3116430217509,egg,5,11,new,false,ocr text,ocr misread the old label
+0282939002250,soy,2,5,new,false,ocr text,may-contain wording missed
+4056489726227,soy,3,5,was may-contain,real,photo,
+06169065,sesame,2,7,was may-contain,real,photo,
+3413160100324,milk,3,9,new,false,ocr text,lactose intolerant

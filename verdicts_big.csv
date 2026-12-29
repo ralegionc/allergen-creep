@@ -1,0 +1,242 @@
+code,allergen,old_image,new_image,years,verdict,older_label_warned,maybe_labelling_only,checked_by,reason
+0039047010208,milk,2,4,1.2,false,,,photo,older label already lists it
+00332408,peanut,1,3,2.5,false,,,photo,warning only
+0068000702270,soy,1,8,4.9,false,,,photo,older label already lists it
+0068100896336,milk,3,5,2.6,false,,,photo,older label already lists it
+0068437389693,milk,1,12,5.1,false,,,photo,older label already lists it
+00423069,peanut,2,7,3.8,false,,,photo,warning only
+0078895126396,soy,2,28,7.0,false,,,photo,older label already lists it
+0078895731033,milk,6,23,6.2,false,,,photo,word is not that allergen as an ingredient
+0652655300037,milk,4,11,10.3,real,yes,,photo,milk chocolate chips added
+0787692834631,milk,3,5,2.6,false,,,photo,warning only
+0787692834631,egg,3,5,2.6,false,,,photo,warning only
+2000000146362,egg,5,14,6.4,false,,,photo,warning only
+20080662,peanut,1,10,5.5,real,yes,,photo,chopped peanuts replaced almonds
+20088484,wheat/gluten,2,6,1.2,false,,,photo,free-from claim
+20088484,milk,2,6,1.2,false,,,photo,free-from claim
+20095291,soy,5,23,4.7,real,yes,,photo,sunflower lecithin became soy
+20130770,soy,3,7,6.9,real,no,yes,photo,"possibly only new labelling: older label said lecithin, source not given"
+20131968,milk,15,23,1.4,false,,,photo,older label already lists it
+20996680,wheat/gluten,2,12,3.1,real,no,,photo,wheat starch added
+20022464,soy,19,93,7.3,real,yes,yes,photo,"possibly only new labelling: older label said lecithin, source not given"
+20673635,egg,10,20,4.6,false,,,photo,older label already lists it
+20169404,fish,5,41,7.1,false,,,photo,older label already lists it
+3116430208941,tree nuts,11,38,7.3,false,,,photo,warning only
+3116430208941,egg,11,38,7.3,false,,,photo,warning only
+26015835,egg,4,11,7.3,false,,,photo,older label already lists it
+3182180060290,soy,5,14,6.3,false,,,photo,warning only
+3182180060290,egg,5,14,6.3,false,,,photo,warning only
+3188720004403,mustard,7,14,6.6,false,,,photo,warning only
+3188720004403,fish,7,14,6.6,false,,,photo,warning only
+3188720004403,egg,7,14,6.6,false,,,photo,warning only
+26073590,soy,14,16,3.0,real,no,,photo,sunflower lecithin became soy
+3178530403022,soy,24,34,4.7,real,no,yes,photo,"possibly only new labelling: older label said lecithin, source not given"
+3188720601138,mustard,7,15,7.0,false,,,photo,warning only
+3222473273652,milk,5,7,4.3,false,,,photo,older label already lists it
+3168930007906,sulphites,1,10,5.4,real,no,yes,photo,possibly only new labelling: older label said potato powder
+3250391324354,fish,1,5,5.0,false,,,photo,older label already lists it
+3254560015364,soy,2,19,11.2,real,yes,,photo,sunflower lecithin became soy
+3254560171541,milk,19,29,1.7,false,,,photo,older label already lists it
+3250391698974,mustard,2,6,10.0,false,,,photo,older label already lists it
+3250391738229,soy,2,14,8.1,real,yes,,photo,sunflower lecithin became soy
+20691974,soy,7,22,8.2,real,yes,,photo,sunflower lecithin became soy
+3259426014284,milk,8,13,3.3,false,,,photo,older label already lists it
+3095751510011,celery,3,26,3.8,false,,,photo,older label already lists it
+3095759490018,celery,2,25,2.9,real,no,,photo,celery juice added
+3256226383862,egg,1,13,1.6,false,,,photo,older label already lists it
+3256226383862,wheat/gluten,1,13,1.6,false,,,photo,older label already lists it
+3256223365304,egg,3,12,5.5,real,yes,yes,photo,"possibly only new labelling: older label said cheese, preservative not given"
+3266191007649,egg,7,10,2.8,false,,,photo,older label already lists it
+3270190028505,soy,6,19,7.6,real,yes,,photo,soy protein added
+3270190202769,wheat/gluten,2,16,6.7,real,no,,photo,soy sauce and sesame oil added
+3270190202769,sesame,2,16,6.7,real,no,,photo,soy sauce and sesame oil added
+3270190202769,soy,2,16,6.7,real,no,,photo,soy sauce and sesame oil added
+3270160717323,milk,2,11,4.7,false,,,photo,older label already lists it
+3270160810796,celery,1,4,3.0,false,,,photo,warning only
+3270160810796,egg,1,4,3.0,false,,,photo,warning only
+3270160810796,mustard,1,4,3.0,false,,,photo,warning only
+3270160810796,sesame,1,4,3.0,false,,,photo,warning only
+3270160810796,soy,1,4,3.0,false,,,photo,warning only
+3270160820788,soy,4,11,7.0,false,,,photo,warning only
+3270160872718,sesame,3,13,4.0,false,,,photo,warning only
+3270160872718,soy,3,13,4.0,false,,,photo,warning only
+3281322051001,egg,4,16,9.6,false,,,photo,older label already lists it
+3245412520549,milk,3,6,4.3,real,no,,photo,skimmed milk replaced egg white
+3288131500102,wheat/gluten,4,13,6.3,real,yes,,photo,baby cereal went from rice to 35% wheat; an older photo of the box warns of gluten
+3245413330338,wheat/gluten,2,7,1.7,real,no,yes,photo,"possibly only new labelling: older label said glucose syrup, source not given"
+3245414145238,wheat/gluten,1,5,3.2,real,yes,yes,photo,possibly only new labelling: older label said flavourings
+3250392401283,soy,3,9,6.2,real,yes,,photo,sunflower lecithin became soy
+3263851321411,tree nuts,2,12,8.4,real,yes,yes,photo,possibly only new labelling: older label said natural flavouring
+3335880006529,fish,2,6,8.0,false,,,photo,warning only
+3335880006529,shellfish,2,6,8.0,false,,,photo,warning only
+3335880006529,egg,2,6,8.0,false,,,photo,warning only
+3263852551114,egg,5,13,1.7,real,yes,,photo,egg added
+3350031532528,milk,3,6,7.1,real,yes,,photo,butter replaced palm fat
+3350033305496,soy,2,13,9.0,real,no,,photo,sunflower lecithin became soy
+3248830440109,wheat/gluten,5,25,9.5,real,yes,,photo,wheat flour replaced maize starch
+3497917000907,milk,4,78,9.9,false,,,photo,older label already lists it
+3480342917834,tree nuts,8,13,3.2,false,,,photo,older label already lists it
+3560070261086,tree nuts,1,4,5.6,false,,,photo,older label already lists it
+3560070343393,egg,3,9,5.3,false,,,photo,older label already lists it
+3560070393763,sulphites,6,15,2.0,real,no,,photo,sodium disulphite added
+3564700027523,soy,6,9,3.5,real,no,,photo,sunflower lecithin became soy
+3560071083946,egg,33,35,1.8,false,,,photo,warning only
+3564700542750,wheat/gluten,12,23,6.5,real,no,,photo,wheat starch added
+3596710383269,fish,1,4,7.0,false,,,photo,older label already lists it
+3426724000015,soy,12,14,1.9,real,no,,photo,sunflower lecithin became soy
+3560070825219,sesame,6,25,3.2,false,,,photo,warning only
+3560070825219,egg,6,25,3.2,false,,,photo,warning only
+3560070825219,milk,6,25,3.2,false,,,photo,warning only
+3596710055715,fish,1,4,4.9,false,,,photo,older label already lists it
+3770003246008,milk,5,24,3.8,real,yes,,photo,skimmed milk powder added
+4000417700001,soy,4,19,2.4,false,,,photo,older label already lists it
+4000417702005,soy,4,31,3.7,false,,,photo,older label already lists it
+4038375024396,soy,2,28,5.5,false,,,photo,warning only
+5051622956058,egg,1,7,4.0,false,,,photo,older label already lists it
+5060195908265,egg,2,5,2.0,false,,,photo,warning only
+5060245605397,peanut,5,12,4.0,false,,,photo,warning only
+5410126050561,tree nuts,2,6,8.4,false,,,photo,word is not that allergen as an ingredient
+5413110011104,mustard,1,10,5.8,false,,,photo,warning only
+5413110011104,peanut,1,10,5.8,false,,,photo,warning only
+5604321002078,wheat/gluten,1,5,3.7,false,,,photo,older label already lists it
+6194005447039,tree nuts,1,3,4.3,false,,,photo,older label already lists it
+6194005447039,soy,1,3,4.3,false,,,photo,older label already lists it
+7610100034084,egg,2,21,3.7,false,,,photo,older label already lists it
+6001092500052,egg,13,27,5.2,false,,,photo,warning only
+6001092500052,soy,13,27,5.2,false,,,photo,warning only
+6001092500052,wheat/gluten,13,27,5.2,false,,,photo,warning only
+6001092500052,milk,13,27,5.2,false,,,photo,warning only
+7613036337342,milk,2,17,6.0,false,,,photo,older label already lists it
+7613036352734,wheat/gluten,20,47,2.2,real,no,,photo,oat flour added; both labels say gluten free
+7613379381033,milk,2,6,3.4,false,,,photo,older label already lists it
+8000500242131,egg,2,15,5.1,false,,,photo,word is not that allergen as an ingredient
+8000139910197,wheat/gluten,2,6,5.6,false,,,photo,older label already lists it
+8000430133172,milk,2,23,4.8,false,,,photo,older label already lists it
+8004030352612,fish,11,15,2.6,false,,,photo,older label already lists it
+5411188116844,milk,4,12,4.5,false,,,photo,free-from claim
+5411188543398,soy,16,24,2.0,false,,,photo,older label already lists it
+5411188543398,milk,16,24,2.0,false,,,photo,older label already lists it
+8410022109674,soy,1,8,2.0,false,,,photo,older label already lists it
+8410022109674,egg,1,8,2.0,false,,,photo,older label already lists it
+5901384503789,egg,4,14,7.3,false,,,photo,warning only
+5901384503789,sesame,4,14,7.3,false,,,photo,warning only
+5901384503789,celery,4,14,7.3,false,,,photo,warning only
+5901384503789,mustard,4,14,7.3,false,,,photo,warning only
+5901384503789,shellfish,4,14,7.3,false,,,photo,warning only
+5901384503789,fish,4,14,7.3,false,,,photo,warning only
+5901384503789,sulphites,4,7,2.2,false,,,photo,warning only
+5430000408028,soy,2,10,5.9,real,no,,photo,soy lecithin added
+8480000681881,milk,7,10,3.7,false,,,photo,older label already lists it
+7610846897318,egg,3,10,2.3,false,,,photo,older label already lists it
+8710502100864,egg,4,8,5.4,false,,,photo,older label already lists it
+7616700033052,wheat/gluten,1,6,3.7,false,,,photo,older label already lists it
+8901063093355,soy,2,8,6.1,real,no,yes,photo,possibly only new labelling: older label said emulsifier 322
+9000295871904,milk,3,9,7.2,false,,,photo,word is not that allergen as an ingredient
+7622210788573,soy,1,5,1.4,false,,,photo,older label already lists it
+7622300707880,tree nuts,5,8,2.0,false,,,photo,warning only
+8801043022705,tree nuts,14,24,3.0,false,,,photo,warning only
+8850124065414,wheat/gluten,2,5,2.9,false,,,photo,older label already lists it
+8712566332175,mustard,9,18,4.7,false,,,photo,warning only
+8712566332175,sesame,9,18,4.7,false,,,photo,warning only
+8712566332175,egg,9,18,4.7,false,,,photo,warning only
+8712566332175,milk,9,18,4.7,false,,,photo,warning only
+8008698026090,wheat/gluten,2,23,5.1,false,,,photo,free-from claim
+7501008703441,sulphites,2,7,7.8,real,no,,photo,sodium metabisulphite added
+5419980021823,soy,3,7,2.5,real,yes,yes,photo,"possibly only new labelling: older label said chocolate, contents not given"
+4038700101105,mustard,1,8,6.3,false,,,photo,warning only
+4038700101105,soy,1,8,6.3,false,,,photo,warning only
+4038700101105,egg,1,8,6.3,false,,,photo,warning only
+4000400117717,celery,1,11,4.6,false,,,photo,warning only
+4000400117717,mustard,1,11,4.6,false,,,photo,warning only
+4000400117717,milk,1,11,4.6,false,,,photo,warning only
+4000400117717,soy,1,11,4.6,false,,,photo,warning only
+4000400117717,egg,1,11,4.6,false,,,photo,warning only
+8001665706674,mustard,4,14,4.4,false,,,photo,warning only
+8001665706674,soy,4,14,4.4,false,,,photo,warning only
+8001665706674,egg,4,14,4.4,false,,,photo,warning only
+7613404133231,milk,3,4,1.0,false,,,photo,older label already lists it
+0643843715344,soy,2,52,6.8,real,no,,photo,"soybean oil added, label now says contains soy"
+8711327318144,tree nuts,41,46,1.4,false,,,photo,different flavours or a multipack
+3396411235962,tree nuts,2,6,6.3,false,,,photo,older label already lists it
+3396411235962,egg,2,6,6.3,false,,,photo,older label already lists it
+3415581509717,milk,2,12,6.1,false,,,photo,older label already lists it
+3415581545715,wheat/gluten,10,24,1.1,false,,,photo,different flavours or a multipack
+3415581545715,egg,10,24,1.1,false,,,photo,different flavours or a multipack
+3415581545715,soy,10,24,1.1,false,,,photo,different flavours or a multipack
+3415581545715,milk,2,24,6.8,false,,,photo,different flavours or a multipack
+8410076610430,milk,2,9,4.3,false,,,photo,older label already lists it
+8595229917656,soy,3,7,1.5,false,,,photo,older label already lists it
+20809072,egg,6,11,2.1,false,,,photo,older label already lists it
+4311501646816,milk,2,8,3.5,false,,,photo,warning only
+4311501646816,soy,2,8,3.5,false,,,photo,warning only
+4311501646816,celery,2,8,3.5,false,,,photo,warning only
+3036812100673,tree nuts,3,6,1.3,false,,,photo,word is not that allergen as an ingredient
+8710472000119,milk,4,7,3.3,false,,,photo,free-from claim
+8710472000119,wheat/gluten,4,7,3.3,false,,,photo,free-from claim
+4305615678672,soy,8,10,2.1,false,,,photo,warning only
+8711723141100,milk,1,8,5.1,false,,,photo,older label already lists it
+3350033632554,egg,5,12,4.3,unclear,,,photo,"older label cut off just before '... powder', where the newer one has egg powder"
+9300633903305,soy,2,5,6.9,false,,,photo,older label already lists it
+0052600751233,egg,2,5,6.7,false,,,photo,older label already lists it
+4056489209997,wheat/gluten,5,34,4.1,false,,,photo,older label already lists it
+3178530419375,soy,2,8,3.3,real,no,,photo,sunflower lecithin became soy
+7614800852023,wheat/gluten,2,7,2.1,false,,,photo,older label already lists it
+8052879380013,egg,2,6,1.8,false,,,photo,older label already lists it
+8593893769687,tree nuts,3,11,1.7,false,,,photo,older label already lists it
+8593893769687,egg,3,11,1.7,false,,,photo,older label already lists it
+5060699970331,sesame,2,6,3.3,false,,,photo,older label already lists it
+4820005194124,soy,1,3,3.5,false,,,photo,older label already lists it
+5060469988474,peanut,2,7,1.2,false,,,photo,warning only
+7624841865777,tree nuts,4,6,1.6,false,,,photo,older label already lists it
+3760121215284,egg,2,6,6.0,false,,,photo,older label already lists it
+5034083002250,egg,2,4,2.9,real,yes,,photo,whole egg powder added
+29122004,milk,5,10,3.7,false,,,photo,warning only
+3263850573798,milk,5,9,3.0,false,,,photo,word is not that allergen as an ingredient
+4099200063539,peanut,4,7,1.2,false,,,photo,warning only
+4099200063539,milk,4,7,1.2,false,,,photo,warning only
+4099200063539,tree nuts,4,7,1.2,false,,,photo,warning only
+3188728014978,mustard,3,5,1.2,false,,,photo,warning only
+4099100043129,sesame,2,6,1.3,real,no,,photo,sesame added
+7627534003814,milk,3,4,1.2,false,,,photo,older label already lists it
+4056489242000,milk,6,8,2.3,false,,,photo,word is not that allergen as an ingredient
+3250393054488,soy,2,8,5.3,real,yes,yes,photo,"possibly only new labelling: older label said lecithin, source not given"
+8059070744132,lupin,3,11,4.1,false,,,photo,warning only
+3560071266721,soy,3,15,3.6,real,yes,,photo,sunflower lecithin became soy
+0702382999209,mustard,2,7,2.9,real,not shown,,photo,mustard added
+4056489385202,mustard,3,12,4.0,real,not shown,,photo,mustard flour added
+8076809580670,soy,4,7,1.3,real,yes,,photo,soybean oil added to the oil blend
+0842096109102,sesame,3,10,1.7,false,,,photo,warning only
+0842096109102,soy,3,10,1.7,false,,,photo,warning only
+0842096109102,egg,3,10,1.7,false,,,photo,warning only
+4056489512233,wheat/gluten,3,9,4.1,false,,,photo,free-from claim
+8480000233738,milk,4,6,3.4,real,yes,,photo,skimmed milk powder added
+8906010500870,soy,2,3,1.1,false,,,photo,older label already lists it
+7613312368008,milk,2,4,3.6,false,,,photo,warning only
+8901063001022,soy,2,3,1.9,real,no,yes,photo,possibly only new labelling: older label said emulsifier 322
+3421557922251,wheat/gluten,1,8,3.3,false,,,photo,older label already lists it
+3279130921692,milk,1,3,2.1,false,,,photo,older label already lists it
+4044889004632,milk,2,6,2.3,false,,,photo,warning only
+0039400229988,wheat/gluten,4,10,1.8,false,,,photo,free-from claim
+3173310025197,milk,1,3,2.4,false,,,photo,older label already lists it
+4061462255328,milk,2,5,2.5,false,,,photo,word is not that allergen as an ingredient
+0850021905897,egg,2,8,2.6,real,not shown,,photo,egg added; box went from egg free to new recipe contains eggs
+3273221113973,tree nuts,3,15,2.2,false,,,photo,different flavours or a multipack
+4061464177512,sesame,9,11,1.1,false,,,photo,warning only
+4061464177512,mustard,9,11,1.1,false,,,photo,warning only
+4061464177512,soy,9,11,1.1,false,,,photo,warning only
+4061464177512,lupin,9,11,1.1,false,,,photo,warning only
+4061464177512,peanut,9,11,1.1,false,,,photo,warning only
+3596710522934,tree nuts,3,9,1.8,false,,,photo,different flavours or a multipack
+3596710522934,wheat/gluten,3,9,1.8,false,,,photo,different flavours or a multipack
+3596710522934,egg,3,9,1.8,false,,,photo,different flavours or a multipack
+0628834181988,tree nuts,2,17,1.6,false,,,photo,warning only
+0628834181988,egg,2,17,1.6,false,,,photo,warning only
+0628834181988,milk,2,17,1.6,false,,,photo,warning only
+0194346193875,soy,2,10,1.4,false,,,photo,older label already lists it
+5020580553647,sesame,2,3,1.5,unclear,,,photo,"older label folded over the oil list, where the newer one has sesame oil"
+00797474,sesame,2,19,2.2,unclear,,,photo,"older photo ends before the last ingredients, where the newer one has sesame oil"
+42239482,celery,1,11,5.4,false,,,photo,older label already lists it
+18919936,soy,1,4,1.1,false,,,photo,older label already lists it
+0055653639558,peanut,4,8,1.0,false,,,photo,free-from claim
+3165350001248,egg,2,3,1.6,false,,,photo,older label already lists it
+3140100366389,wheat/gluten,5,7,3.6,false,,,photo,older label already lists it

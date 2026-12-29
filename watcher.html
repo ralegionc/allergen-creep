@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pantry watcher</title>
+<link rel="icon" href="data:,">
+<style>
+:root{
+  --ink:#14231f; --shelf:#bfd8d2; --shelf-dark:#a5c5bd; --paper:#fff; --mustard:#ffc93c; --tomato:#c92a19; --slate:#48605b;
+  --label:Bahnschrift,"DIN Alternate","Roboto Condensed","Arial Narrow",sans-serif;
+  --text:"Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--shelf);color:var(--ink);font:16px/1.5 var(--text)}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.page{display:grid;grid-template-columns:300px minmax(0,1fr);gap:40px;max-width:1280px;margin:0 auto;padding:36px 32px 80px}
+.side{position:sticky;top:36px;align-self:start}
+h1{font:700 44px/.95 var(--label);font-stretch:75%;letter-spacing:-.01em;margin:0 0 28px}
+.side h2{font:600 19px/1.2 var(--label);margin:0 0 10px}
+.side section{margin-bottom:30px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:2px solid var(--ink);background:transparent;border-radius:4px;padding:3px 9px;font:400 16px/1.4 var(--label)}
+.chip:hover{background:var(--shelf-dark)}
+.chip[aria-pressed=true]{background:var(--mustard);font-weight:700}
+textarea{width:100%;height:92px;border:2px solid var(--ink);border-radius:4px;background:var(--paper);padding:8px 10px;resize:vertical;font:400 18px/1.4 var(--label);letter-spacing:.04em}
+.do{border:2px solid var(--ink);background:var(--ink);color:#fff;border-radius:4px;padding:7px 14px;font:600 17px/1.3 var(--label);margin-top:8px}
+.do:hover{background:#29443d}
+.do.plain{background:transparent;color:var(--ink)}
+.do.plain:hover{background:var(--shelf-dark)}
+.do:disabled{opacity:.5;cursor:default}
+.note{font-size:14px;line-height:1.45;color:#2b413b;margin:8px 0 0}
+.bad{color:#8e1a0d;font-weight:600}
+.lead{font:600 27px/1.2 var(--label);margin:4px 0 20px;max-width:26em;text-wrap:balance}
+
+/* A product is drawn like the panel on the back of its own pack. */
+.panel{background:var(--paper);border:2px solid var(--ink);padding:12px 18px 14px;margin-bottom:22px}
+.panel header{display:flex;justify-content:space-between;align-items:baseline;gap:16px;border-bottom:10px solid var(--ink);padding-bottom:8px}
+.panel h3{font:700 27px/1.08 var(--label);font-stretch:80%;margin:0;overflow-wrap:anywhere}
+.code{font:400 15px/1.3 var(--label);letter-spacing:.05em;color:var(--slate);white-space:nowrap}
+.gain{border-bottom:5px solid var(--ink);padding:10px 0 12px}
+.gain strong.what{display:block;font:700 23px/1.2 var(--label);color:var(--tomato)}
+.gain p{margin:3px 0 0}
+.gain.settled strong.what{color:var(--ink)}
+.row{border-bottom:1px solid var(--ink);padding:6px 0;margin:0}
+.row b,.gain b{background:linear-gradient(transparent 12%,var(--mustard) 12% 92%,transparent 92%);padding:0 3px;font-weight:700}
+.row .when{color:var(--slate)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0 10px;align-items:start}
+figure{margin:0;min-width:0}
+figcaption{font:600 16px/1.3 var(--label);margin-bottom:5px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+figcaption a{font-weight:400}
+figure .shot{display:block;border:1px solid var(--slate);background:#e8efed;min-height:90px}
+figure img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain;object-position:left top}
+figure .shot.fail{padding:14px;font-size:15px}
+a{color:inherit;text-underline-offset:2px}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:10px}
+.acts b{min-width:5.5em;text-align:center}
+.two{display:flex;gap:16px}
+.small{border:2px solid var(--ink);background:var(--paper);border-radius:4px;padding:4px 11px;font:600 16px/1.35 var(--label)}
+.small:hover{background:#e8efed}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;font-size:14px;color:var(--slate);padding-top:9px}
+.link{border:0;background:none;padding:0;text-decoration:underline;text-underline-offset:2px;font-size:14px;color:inherit}
+.link:hover,a:hover{color:var(--ink);text-decoration-thickness:2px}
+details{padding:7px 0 0}
+summary{cursor:pointer;font:600 16px/1.4 var(--label);width:max-content;max-width:100%}
+.busy{padding:12px 0 4px;margin:0}
+.credit{font-size:13.5px;line-height:1.5;color:#2b413b;border-top:2px solid var(--ink);padding-top:12px}
+@media (max-width:860px){
+  .page{grid-template-columns:minmax(0,1fr);gap:14px;padding:22px 16px 60px}
+  .side{position:static}
+  .side section{margin-bottom:22px}
+  h1{margin-bottom:20px}
+  .panel{padding:10px 13px 12px}
+  .panel header{display:block}
+}
+@media (max-width:560px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="side">
+    <h1>Pantry watcher</h1>
+    <section aria-labelledby="h-avoid">
+      <h2 id="h-avoid">Allergens to watch</h2>
+      <div class="chips" id="chips"></div>
+    </section>
+    <section aria-labelledby="h-add">
+      <h2 id="h-add"><label for="codes">Add products by barcode</label></h2>
+      <textarea id="codes" inputmode="numeric" placeholder="0850021905897"></textarea>
+      <button class="do" id="add">Add products</button>
+      <button class="do plain" id="again">Check all again</button>
+      <p class="note" id="say" role="status">Type the digits under the bars, one product per line.</p>
+    </section>
+    <p class="credit">Always read the pack in your hand. This page reads photos that shoppers uploaded, so it can miss a change
+      or raise a false alarm. In a test on 10,000 products, only about 1 alert in 4 was a real change.<br><br>
+      Barcodes are looked up on <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>,
+      which supplies the data (ODbL) and photos (CC BY-SA). Your allergens stay on this computer.</p>
+  </div>
+  <main>
+    <p class="lead" id="lead"></p>
+    <div id="list"></div>
+  </main>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+let S = {allergens: [], names: [], marks: {}, items: []};
+const busy = new Set(), errors = {}, open = new Set();
+
+// Every text goes in as text, never as markup: product names come from the internet.
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k in e ? e[k] = v : e.setAttribute(k, v);
+  e.append(...kids.flat().filter(k => k !== null && k !== undefined && k !== false));
+  return e;
+}
+const month = t => new Date(t * 1000).toLocaleDateString("en", {month: "short", year: "numeric"});
+const day = t => new Date(t * 1000).toLocaleDateString("en", {day: "numeric", month: "short", year: "numeric"});
+const mine = list => list.filter(a => S.allergens.includes(a));
+// "wheat, and egg" with each allergen in bold, the way packs print them
+const bold = (list, after) => list.flatMap((a, i) => [
+  i ? (i === list.length - 1 ? " and " : ", ") : "", el("b", {}, a), ...(after ? [el("span", {className: "when"}, after(a))] : [])]);
+
+async function call(path, body) {
+  let r;
+  try {
+    r = await fetch(path, body && {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify(body)});
+  } catch { throw Error("The app isn't running. Start watcher.py again, then reload this page."); }
+  const d = await r.json();
+  if (!r.ok) throw Error(d.error);
+  return d;
+}
+function say(text, bad) { $("say").textContent = text; $("say").classList.toggle("bad", !!bad); }
+
+function gains(item) {
+  const out = [];
+  (item.result?.pairs || []).forEach((p, n) => mine(Object.keys(p.gained)).forEach(a => {
+    const about = `${item.code}:${a}:`;
+    // A confirmed change stays confirmed when newer photos arrive; a false alarm is asked again on new photos.
+    const real = Object.keys(S.marks).some(k => k.startsWith(about) && S.marks[k] === "real");
+    out.push({a, n, p, warned: p.gained[a], mark: real ? "real" : S.marks[`${about}${p.old.img}:${p.new.img}`]});
+  }));
+  return out;
+}
+const rank = item => {
+  const g = gains(item);
+  return g.some(x => !x.mark) ? 0 : g.some(x => x.mark === "real") ? 1 : !item.result ? 2
+    : mine(Object.keys(item.result.listed || {})).length ? 3 : 4;
+};
+
+function photo(item, n, side, allergens) {
+  const r = item.result, s = r.pairs[n][side], z = r.photo_code.padStart(13, "0");
+  const full = `https://images.openfoodfacts.org/images/products/${z.slice(0, 3)}/${z.slice(3, 6)}/${z.slice(6, 9)}/${z.slice(9)}/${s.img}.jpg`;
+  const q = new URLSearchParams({code: item.code, pair: n, side, allergens: allergens.join(","), v: r.checked});
+  const title = `${side === "old" ? "Older" : "Newer"} label, ${month(s.t)}`;
+  const shot = el("a", {className: "shot", href: full, target: "_blank", rel: "noopener"});
+  shot.append(el("img", {src: `/label?${q}`, loading: "lazy", alt: `${title}: ingredient list of ${r.name}`, onerror() {
+    if (!this.dataset.again) { this.dataset.again = 1; setTimeout(() => this.src += "&again=1", 2500); return; }
+    shot.classList.add("fail"); shot.textContent = "This photo couldn't be cut to size. Open the full photo instead.";
+  }}));
+  return el("figure", {}, el("figcaption", {}, title, el("a", {href: full, target: "_blank", rel: "noopener"}, "Full photo")), shot);
+}
+const pair = (item, n, allergens) => el("div", {className: "pair"}, photo(item, n, "old", allergens), photo(item, n, "new", allergens));
+
+function mark(item, g, value) {
+  const {a, p} = g;
+  call("/api/mark", {code: item.code, allergen: a, old: p.old.img, new: p.new.img, mark: value})
+    .then(s => { S = s; draw(); }).catch(e => say(e.message, true));
+}
+
+function gainBlock(item, group) {
+  const g0 = group[0], names = group.map(g => g.a), state = g0.mark;
+  const undo = () => group.map(g => el("button", {className: "link", onclick: () => mark(item, g, "")},
+    group.length > 1 ? `Undo ${g.a}` : "Undo")).flatMap(b => [b, " "]);
+  const warned = group.filter(g => g.warned).map(g => g.a);
+  const box = el("div", {className: "gain" + (state ? " settled" : "")});
+  if (state === "false") {
+    box.append(el("p", {}, "You marked ", ...bold(names), " as a false alarm. ", ...undo()));
+    return box;
+  }
+  box.append(el("strong", {className: "what"}, state ? "Gained " : "May have gained ", names.join(" and ")));
+  box.append(el("p", {}, state ? "You confirmed this from the labels. "
+    : `Read on the ${month(g0.p.new.t)} label but not on the ${month(g0.p.old.t)} one. Compare the photos before you trust it. `,
+    warned.length ? `The older label already warned about ${warned.join(" and ")}.` : null));
+  box.append(pair(item, g0.n, names));
+  if (state) box.append(el("p", {}, ...undo()));
+  else group.forEach(g => box.append(el("div", {className: "acts"},
+    group.length > 1 ? el("b", {}, g.a) : null,
+    el("button", {className: "small", onclick: () => mark(item, g, "real"), "aria-label": `${g.a}: it's a real change`}, "It's a real change"),
+    el("button", {className: "small", onclick: () => mark(item, g, "false"), "aria-label": `${g.a}: false alarm`}, "False alarm"))));
+  return box;
+}
+
+function body(item) {
+  const r = item.result, out = [];
+  if (errors[item.code]) out.push(el("p", {className: "row bad"}, errors[item.code]));
+  if (busy.has(item.code)) return [...out, el("p", {className: "busy"}, "Reading its label photos…")];
+  if (!r) return [...out, el("p", {className: "busy"}, "Not checked yet.")];
+  if (!r.found) return [...out, el("p", {className: "row"}, item.typo
+    ? "Not found, and the last digit doesn't fit the others, so it may be mistyped. Compare it with the pack."
+    : "Open Food Facts doesn't have this product yet.")];
+  if (!r.labels) return [...out, el("p", {className: "row"},
+    "No readable ingredient label has been uploaded for this product, so there's nothing to compare. ",
+    el("a", {href: `https://world.openfoodfacts.org/product/${r.photo_code}`, target: "_blank", rel: "noopener"}, "Add a photo on Open Food Facts"))];
+
+  const groups = {};
+  gains(item).forEach(g => (groups[g.n + (g.mark || "")] ??= []).push(g));
+  Object.values(groups).forEach(g => out.push(gainBlock(item, g)));
+
+  const listed = mine(Object.keys(r.listed)), warned = mine(Object.keys(r.warned)).filter(a => !(r.listed[a] >= r.warned[a]));
+  const seen = from => a => ` (last seen ${month(from[a])})`;
+  if (listed.length) out.push(el("p", {className: "row"}, "Read as an ingredient: ", ...bold(listed, seen(r.listed))));
+  if (warned.length) out.push(el("p", {className: "row"}, "Warned about: ", ...bold(warned, seen(r.warned))));
+  if (S.allergens.length && !listed.length && !warned.length) out.push(el("p", {className: "row"},
+    `None of your allergens were read on its ${r.labels} label photo${r.labels > 1 ? "s" : ""}. A word can be missed, so still read the pack.`));
+
+  const shown = Object.keys(groups).length > 0, p = r.pairs[0];
+  if (!shown) out.push(el("p", {className: "row"}, !p
+    ? "Only one label period has been photographed, so there's no older label to compare."
+    : p.matched ? `No gain found for your allergens between ${month(p.old.t)} and ${month(p.new.t)}.`
+    : "The older and newer lists are too different to compare automatically. It may be a new recipe, so compare them yourself."));
+  if (Date.now() / 1000 - r.newest > 2 * 365 * 86400) out.push(el("p", {className: "row"},
+    `The newest label photo is from ${month(r.newest)}. A later change wouldn't show here.`));
+  if (!shown && p) {
+    const d = el("details", {open: open.has(item.code)}, el("summary", {}, "Compare the two labels"));
+    const fill = () => { if (d.open && !d.querySelector(".pair")) d.append(pair(item, 0, listed)); };
+    d.ontoggle = () => { d.open ? open.add(item.code) : open.delete(item.code); fill(); };
+    fill();
+    out.push(d);
+  }
+  return out;
+}
+
+function panel(item) {
+  const r = item.result, name = r?.name || "Barcode " + item.code;
+  return el("article", {className: "panel"},
+    el("header", {}, el("h3", {}, r?.brand && !name.toLowerCase().includes(r.brand.toLowerCase()) ? `${r.brand} ${name}` : name),
+      r?.name ? el("span", {className: "code"}, item.code) : null),
+    ...body(item),
+    el("div", {className: "foot"}, el("span", {}, r ? `Checked ${day(r.checked)}` : ""),
+      el("span", {className: "two"}, el("button", {className: "link", disabled: busy.has(item.code), onclick: () => check([item.code])}, "Check again"),
+        el("button", {className: "link", onclick: () => call("/api/remove", {code: item.code}).then(s => { S = s; draw(); }).catch(e => say(e.message, true)),
+          "aria-label": "Remove " + name}, "Remove"))));
+}
+
+function draw() {
+  $("chips").replaceChildren(...S.names.map(a => el("button", {className: "chip", "aria-pressed": S.allergens.includes(a), onclick() {
+    const next = S.allergens.includes(a) ? S.allergens.filter(x => x !== a) : [...S.allergens, a];
+    call("/api/allergens", {allergens: next}).then(s => { S = s; draw(); }).catch(e => say(e.message, true));
+  }}, a)));
+  const items = S.items.map((x, i) => [rank(x), i, x]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
+  $("list").replaceChildren(...items.map(panel));
+  $("again").hidden = !S.items.length;
+  $("again").disabled = busy.size > 0;
+  const n = items.filter(x => rank(x) === 0).length;
+  $("lead").textContent = !S.allergens.length ? "Pick the allergens you watch for, then add the products you buy."
+    : !items.length ? "Add the products you buy. You'll see any that gained one of your allergens, with both labels side by side."
+    : n ? `${n} of your ${items.length} products may have gained an allergen you watch.`
+    : busy.size ? "Reading labels…"
+    : `No new allergens found in your ${items.length === 1 ? "product" : items.length + " products"}. Still read the pack: a photo can be old or misread.`;
+}
+
+async function check(codes) {
+  codes = codes.filter(c => !busy.has(c));
+  codes.forEach(c => { busy.add(c); delete errors[c]; });
+  draw();
+  const total = codes.length;
+  let done = 0;
+  const work = async () => {
+    for (let c; (c = codes.shift());) {
+      try {
+        const d = await call("/api/check", {code: c}), item = S.items.find(x => x.code === c);
+        if (item) item.result = d.result;
+      } catch (e) { errors[c] = e.message; }
+      busy.delete(c);
+      done++;
+      say(done < total ? `Checked ${done} of ${total}. Open Food Facts allows about 14 a minute.` : `Checked ${total} product${total > 1 ? "s" : ""}.`);
+      draw();
+    }
+  };
+  await Promise.all([work(), work()]);
+}
+
+$("add").onclick = async () => {
+  try {
+    const before = new Set(S.items.map(x => x.code));
+    S = await call("/api/add", {text: $("codes").value});
+    $("codes").value = "";
+    const fresh = S.items.map(x => x.code).filter(c => !before.has(c));
+    fresh.length ? check(fresh) : (say("Those products are already in your pantry."), draw());
+  } catch (e) { say(e.message, true); }
+};
+$("again").onclick = () => check(S.items.map(x => x.code));
+call("/api/pantry").then(s => { S = s; draw(); const n = S.items.filter(x => !x.result).map(x => x.code); if (n.length) check(n); })
+  .catch(e => say(e.message, true));
+</script>
+</body>
+</html>
