@@ -88,7 +88,9 @@ parquet. Cause unknown. Every full-file count above is too low. The JSONL export
 The 48 products that changed had a median of 4.7 years between their two photos. The rate is 1.0% without the changes that may be only new labelling. This is a floor: it leaves
 out what the reader misses. The earlier 2.1% (1.2 to 4.2%) came from 2,000 products and included an estimate for misses.
 About half (22 of 45 where it could be seen) had no earlier warning for that allergen.
-Only about 36% of the sampled products could be compared. Every flag was judged from both photos by an AI model, and no person has double-checked them (27% were real).
+Only about 36% of the sampled products could be compared. The text reader proposed candidates and an AI model
+then judged each one from both photos; 27% of the candidates survived that judgement, and the 48 above are what
+survived. No person has double-checked those 48, so the AI model's own error rate is not measured.
 
 Photo checking: `crops.py` cuts the ingredient lists out, `sheets.py` lays old and new side by side, `whole.py` shows the
 full photos. The scanned text alone gave wrong calls in several cases, so photos stay the final word.
